@@ -201,3 +201,36 @@ label{font-weight:800;display:block;margin:12px 0 6px}
 @keyframes tin{from{transform:translateY(10px);opacity:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (max-width:600px){.lvl{min-width:96px}.top h2{flex-basis:100%;order:3}}
+
+/* ---------- version 2 ---------- */
+.story{display:flex;flex-direction:column;gap:6px;background:var(--card2);border-radius:14px;padding:10px 12px;margin:8px 0}
+.story b{font-family:"Baloo 2",sans-serif;font-size:17px}.story.ok b{color:var(--good)}
+.storyhead{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;margin-bottom:12px}
+.storyhead .dogpic{max-width:120px}.storyhead p{margin:6px 0}
+svg.trail{width:100%;height:auto;display:block;border-radius:18px;margin:8px 0}
+.factlist{margin:0;padding-left:20px}.factlist li{margin:6px 0}
+.ribbon{width:90px;height:120px;display:block;margin:0 auto 6px}.ribbon.sm{width:40px;height:54px;margin:0}
+.ribbons{display:flex;flex-wrap:wrap;gap:10px}.ribbons span{display:flex;flex-direction:column;align-items:center;font-size:12px;max-width:60px;text-align:center}
+.ribbons.mini{justify-content:center;gap:4px;margin:4px 0}.ribbons.mini .ribbon.sm{width:28px;height:38px}
+.bar.timer{margin:6px 0 10px}.bar.timer i{background:var(--gold);transition:width .1s linear}
+.board{margin:14px auto;border-collapse:collapse;min-width:min(100%,360px)}
+.board td{padding:4px 10px;border-bottom:1px solid var(--line);text-align:left}.board tr.me{background:var(--card2);font-weight:800}
+.board td.bd .dogpic{width:44px;height:44px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.pick2{display:flex;flex-wrap:wrap;gap:8px}
+.pick2 button{display:flex;flex-direction:column;align-items:center;gap:2px;border:3px solid transparent;background:var(--card2);border-radius:16px;padding:6px 10px;font-weight:800;color:var(--ink)}
+.pick2 button .dogpic{width:56px;height:56px}.pick2 button.on{border-color:var(--good)}.pick2 button:disabled{opacity:.35}
+.race{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px;align-items:stretch;min-height:60vh}
+.race .side{display:flex;flex-direction:column;gap:12px;background:var(--card);border-radius:22px;padding:12px;text-align:center;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.race .side.s0{border-top:8px solid #3c7dd9}.race .side.s1{border-top:8px solid #d6457a}
+.race .side.locked{opacity:.45}
+.race .rn{display:flex;flex-direction:column;align-items:center}.race .rn .big{font-size:44px;line-height:1}
+.rbtn{flex:1;min-height:90px;border:0;border-radius:18px;font:800 26px "Baloo 2",sans-serif;color:#fff;touch-action:manipulation}
+.rbtn.t{background:var(--good)}.rbtn.f{background:var(--bad)}.rbtn:disabled{filter:grayscale(.7);opacity:.6}
+.rq{display:flex;flex-direction:column;justify-content:center;text-align:center;background:var(--card);border-radius:22px;padding:16px}
+.rq .food{font-size:clamp(20px,3.4vw,30px);font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.15;margin:10px 0}
+.rmsg{min-height:3em;font-weight:700}
+.shop.own{outline:3px solid var(--good)}
+.shop h3{margin-bottom:4px}.shop .btn{width:100%;margin-top:8px}
+.mission.done{outline:3px solid var(--good)}.mission h3{margin-bottom:6px}.mission .btn{margin-top:6px}
+@media (max-width:700px){.race{grid-template-columns:1fr 1fr}.race .rq{grid-column:1/-1;order:-1}.storyhead{grid-template-columns:80px 1fr}.storyhead .dogpic{max-width:80px}}
